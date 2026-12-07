@@ -1,6 +1,6 @@
 {
   "name": "squadguessr",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "A Geogussr for Squad",
   "author": "Maxime 'sharkman' Boussard",
   "license": "MIT",
@@ -32,13 +32,13 @@
   },
   "devDependencies": {
     "@types/leaflet": "^1.9.15",
-    "@types/node": "^22.10.3",
+    "@types/node": "^26.6.5",
     "animate.css": "^4.1.1",
     "copy-webpack-plugin": "^14.0.0",
     "css-loader": "^7.1.2",
     "css-minimizer-webpack-plugin": "^8.0.0",
     "dotenv-webpack": "^9.0.0",
-    "eslint": "^9.39.2",
+    "eslint": "^10.13.0",
     "fflate": "^0.8.3",
     "fs-extra": "^11.2.0",
     "fuse.js": "^7.1.0",
@@ -53,21 +53,21 @@
     "mini-css-extract-plugin": "^2.9.2",
     "mkdirp": "^3.0.1",
     "path": "^0.12.7",
-    "postcss": ">=8.5.31",
+    "postcss": ">=8.5.33",
     "qrcode": "^1.5.4",
     "robotstxt-webpack-plugin": "^8.0.0",
-    "sass": "^1.106.1",
-    "sass-loader": "^17.0.1",
-    "select2": "^4.1.0",
+    "sass": "^1.108.2",
+    "sass-loader": "^17.1.1",
+    "select2": "^4.1.1",
     "spin.js": "^4.1.2",
     "style-loader": "^4.0.0",
     "stylelint": "^16.12.0",
     "stylelint-config-standard-scss": "^14.0.0",
     "terser-webpack-plugin": "^5.6.1",
     "tippy.js": "^6.3.7",
-    "uuid": "^11.0.5",
-    "webpack": "^5.112.1",
-    "webpack-cli": "^7.2.3",
+    "uuid": "^14.0.3",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1",
     "webpack-dev-server": "^6.1.0",
     "webpack-merge": "^6.0.1"
   },
@@ -79,7 +79,7 @@
     }
   },
   "dependencies": {
-    "dotenv": "^8.6.0",
-    "ws": "^8.21.3"
+    "dotenv": "^18.0.9",
+    "ws": "^8.23.0"
   }
 }

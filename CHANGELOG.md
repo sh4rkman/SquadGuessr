@@ -1,7 +1,19 @@
-# <img src="https://img.shields.io/badge/-unreleased-888888?style=for-the-badge"> **Unreleased**
+# <img src="https://img.shields.io/badge/-minor%20release-cd6f68?style=for-the-badge"> **2.3.0** *(2026-12-07)*
 
 </br><img src="https://img.shields.io/badge/-new%20features-green">
+- Added team play to classic multiplayer: 2–10 teams ranked by team, with Sum, Midpoint and Leader variants and optional minus points for far-off or missing guesses (by Hans-Vader in [#43](https://github.com/sh4rkman/SquadGuessr/pull/43))
+- Added live standings while waiting for the other players, with a ✓ for everyone who answered; the big screen shows them all the time (by Hans-Vader in [#44](https://github.com/sh4rkman/SquadGuessr/pull/44))
+- The enlarged hint picture can now be zoomed and panned, and pinching no longer zooms the whole page (by Hans-Vader in [#51](https://github.com/sh4rkman/SquadGuessr/pull/51))
+- Added an optional speed bonus in timed modes, in singleplayer and multiplayer: up to a quarter of the round's points for quick answers (not available in team play) (by Hans-Vader in [#52](https://github.com/sh4rkman/SquadGuessr/pull/52))
 - Added dots for existing and queued guesses on the review map, colour-coded by status, to spot repeats before export
+
+</br><img src="https://img.shields.io/badge/-%20improv%20-orange"> 
+- Singleplayer timer now runs on a real clock, so it stays correct when the tab is in the background (by Hans-Vader in [#52](https://github.com/sh4rkman/SquadGuessr/pull/52))
+- Updated nginx image from 1.27 to 1.30 (by Hans-Vader in [#55](https://github.com/sh4rkman/SquadGuessr/pull/55))
+- Updated npm dependencies (dotenv 18, eslint 10, uuid 14, @types/node 26)
+
+</br><img src="https://img.shields.io/badge/-bug%20fix-firebrick">
+- Fixed players being marked as stalled when a preloaded image was still waiting for a retry as the next round started (by Hans-Vader in [#53](https://github.com/sh4rkman/SquadGuessr/pull/53))
 
 </br></br><!-- CHANGELOG SPLIT MARKER -->
 
