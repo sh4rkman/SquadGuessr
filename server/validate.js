@@ -71,6 +71,7 @@ export function validSettings(s) {
     return Boolean(s) && MODES.includes(s.mode) && TIMERS.includes(s.timer) && ROUNDS.includes(s.rounds)
         && (s.next === undefined || NEXTS.includes(s.next))
         && (s.keepCode === undefined || typeof s.keepCode === "boolean")
+        && (s.speedBonus === undefined || typeof s.speedBonus === "boolean")
         && validTeamSettings(s);
 }
 
