@@ -416,7 +416,6 @@ import { Marker, Polyline, Polygon, LayerGroup, Util, Layer, DomUtil, Circle } f
             this._measurementLayer.clearLayers();
 
             if (options.showArea) {
-                formatter = options.formatArea || this.formatArea.bind(this);
                 let area = circleArea(this.getRadius());
                 Marker.measurement(latLng,
                     formatter(area), options.lang.totalArea, 0, options)

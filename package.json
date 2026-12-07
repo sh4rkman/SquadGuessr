@@ -20,17 +20,15 @@
     "url": "https://github.com/sh4rkman/SquadGuessr/issues"
   },
   "private": false,
-  "jshintConfig": {
-    "esversion": 11
-  },
   "scripts": {
     "start": "webpack serve -c ./config/webpack.config.js",
     "build": "webpack -c ./config/webpack.config.js",
-    "lint": "stylelint --fix -c ./config/.stylelintrc.json ./src/**/*.scss && htmlhint --config ./config/.htmlhintrc.json --nocolor ./src/ && jshint ./src/ ./server/ && eslint --fix -c ./config/.eslintrc.js ./src/ ./server/",
+    "lint": "stylelint --fix -c ./config/.stylelintrc.json ./src/**/*.scss && htmlhint --config ./config/.htmlhintrc.json --nocolor ./src/ && eslint --fix -c ./config/.eslintrc.js ./src/ ./server/",
     "test": "node --test server/",
     "server": "node server/index.js"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/leaflet": "^1.9.15",
     "@types/node": "^26.6.5",
     "animate.css": "^4.1.1",
@@ -42,12 +40,12 @@
     "fflate": "^0.8.3",
     "fs-extra": "^11.2.0",
     "fuse.js": "^7.1.0",
+    "globals": "^17.15.0",
     "html-loader": "^5.1.0",
     "html-webpack-plugin": "^5.6.3",
     "htmlhint": "^1.9.1",
-    "i18next": "^24.2.0",
+    "i18next": "^26.7.2",
     "jquery": "^3.7.1",
-    "jshint": "^2.13.6",
     "leaflet": "^2.0.0-alpha.1",
     "leaflet-loader": "^0.0.3",
     "mini-css-extract-plugin": "^2.9.2",
@@ -73,9 +71,8 @@
   },
   "overrides": {
     "phin": "^3.7.1",
-    "jshint": {
-      "lodash": "^4.18.1",
-      "minimatch": "^3.1.5"
+    "htmlhint": {
+      "glob": "^14.0.6"
     }
   },
   "dependencies": {

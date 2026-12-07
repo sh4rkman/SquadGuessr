@@ -25,10 +25,6 @@ export default [
                 "error",
                 { "before": true }
             ],
-            "linebreak-style": [
-                "error",
-                "windows"
-            ],
             "quotes": [
                 "error",
                 "double"
