@@ -46,7 +46,7 @@
     "htmlhint": "^1.9.1",
     "i18next": "^26.7.2",
     "jquery": "^3.7.1",
-    "leaflet": "^2.0.0-alpha.1",
+    "leaflet": "^2.0.0-beta.6",
     "leaflet-loader": "^0.0.3",
     "mini-css-extract-plugin": "^2.9.2",
     "mkdirp": "^3.0.1",
